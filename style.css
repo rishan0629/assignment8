@@ -1,0 +1,33 @@
+body {
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+
+.todo-box {
+  max-width: 600px;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.task-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+@media (max-width: 576px) {
+  .todo-box {
+    padding: 18px;
+  }
+
+  .task-actions {
+    margin-top: 10px;
+    width: 100%;
+  }
+}
